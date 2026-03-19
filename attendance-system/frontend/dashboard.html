@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard</title>
+<link rel="stylesheet" href="css/dashboard.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body onload="loadDashboard()">
+
+<div class="sidebar">
+    <h2 id="roleTitle"></h2>
+    <div id="menu"></div>
+</div>
+
+<div class="main">
+
+    <h1>Dashboard</h1>
+
+    <button onclick="logout()">Logout</button>
+    <button onclick="toggleTheme()">🌙</button>
+
+    <input type="date" id="dateFilter">
+    <button onclick="filterData()">Filter</button>
+
+    <div class="cards">
+        <div class="card">Total: <span id="total"></span></div>
+        <div class="card">Present: <span id="present"></span></div>
+        <div class="card">Absent: <span id="absent"></span></div>
+        <div class="card">Leave: <span id="leave"></span></div>
+    </div>
+
+    <canvas id="chart"></canvas>
+
+</div>
+
+<script src="dashboard.js"></script>
+<script src="router.js"></script>
+
+</body>
+</html>

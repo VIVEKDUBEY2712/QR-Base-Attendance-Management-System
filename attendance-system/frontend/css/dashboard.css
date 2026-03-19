@@ -1,0 +1,43 @@
+body {
+    display: flex;
+    font-family: Arial;
+    margin: 0;
+    background:url('https://www.gla.ac.in/images/computer-engineering.jpg') center/cover;
+}
+
+.sidebar {
+    width: 200px;
+    background: #55697d;
+    color: white;
+    height: 100vh;
+    padding: 20px;
+    
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    margin: 10px 0;
+}
+
+.main {
+    flex: 1;
+    padding: 20px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 10px;
+}
+
+.card {
+    background: #3498db;
+    padding: 20px;
+    color: white;
+}
+
+.light {
+    background: white;
+    color: black;
+}

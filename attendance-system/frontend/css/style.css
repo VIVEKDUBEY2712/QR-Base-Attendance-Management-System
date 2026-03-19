@@ -1,0 +1,41 @@
+body {
+    font-family: Arial;
+    
+    background:url('https://www.gla.ac.in/images/computer-engineering.jpg') center/cover;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: white;
+}
+
+.login-box {
+    background: rgba(255,255,255,0.1);
+    padding: 30px;
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+}
+.form-box{
+    background: rgba(255,255,255,0.1);
+    padding: 30px;
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+
+}
+
+input {
+    display: block;
+    margin: 10px 0;
+    padding: 10px;
+    width: 200px;
+}
+
+button {
+    padding: 10px;
+    width: 100%;
+    background: #3498db;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
